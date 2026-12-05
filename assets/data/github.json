@@ -1,6 +1,6 @@
 {
   "owner": "CCSU-HorizonLab",
-  "generated_at": "2026-12-03T19:31:44.415Z",
+  "generated_at": "2026-12-05T00:59:32.842Z",
   "repos": [
     {
       "name": "Chrono_Trace",
@@ -41,7 +41,7 @@
     },
     {
       "name": "DakeCert",
-      "description": "达证通 DakeCert — 高校教学质量管理与在线考试平台：题库组卷 · 在线考试 · Judge0 代码在线判题 · Word 模板编辑 · OBE 认证闭环，Docker 一键部署。DakeCert — University teaching-quality & online-exam platform (OBE closed loop): question bank, exam composing, Judge0 code judging, Word template editor. One-click Docker deployment.",
+      "description": "达证通 — 工程教育认证数智平台（OBE 认证闭环）：题库组卷 · 在线考试 · Judge0 代码在线判题 · Word 模板编辑，Docker 一键部署。DakeCert — Engineering education accreditation platform (OBE closed loop): question bank, exam composing, Judge0 code judging, Word template editing. One-click Docker deployment.",
       "html_url": "https://github.com/CCSU-HorizonLab/DakeCert",
       "language": "Python",
       "topics": [
@@ -57,7 +57,7 @@
       ],
       "stargazers_count": 1,
       "forks_count": 0,
-      "updated_at": "2026-11-12T13:50:11Z"
+      "updated_at": "2026-12-04T06:17:17Z"
     },
     {
       "name": "enPromote",
@@ -141,7 +141,7 @@
       "location": "",
       "html_url": "https://github.com/shuguang-cmd",
       "avatar_url": "https://avatars.githubusercontent.com/u/204503919?v=4",
-      "contributions": 140,
+      "contributions": 141,
       "avatar_path": "assets/data/avatars/shuguang-cmd.png"
     },
     {
@@ -189,6 +189,17 @@
       "avatar_path": "assets/data/avatars/zzhaoos.png"
     },
     {
+      "login": "ting0514",
+      "name": "ting0514",
+      "class_name": "23计科04",
+      "bio": "Loading......",
+      "location": "",
+      "html_url": "https://github.com/ting0514",
+      "avatar_url": "https://avatars.githubusercontent.com/u/175179401?v=4",
+      "contributions": 1,
+      "avatar_path": "assets/data/avatars/ting0514.png"
+    },
+    {
       "login": "94jiuyang",
       "name": "94jiuyang",
       "class_name": "21计科03",
@@ -211,15 +222,15 @@
       "avatar_path": "assets/data/avatars/kaihuang614.png"
     },
     {
-      "login": "ting0514",
-      "name": "ting0514",
-      "class_name": "23计科04",
-      "bio": "Loading......",
+      "login": "parrowormsby720-beep",
+      "name": "parrowormsby720-beep",
+      "class_name": "25网安02",
+      "bio": "",
       "location": "",
-      "html_url": "https://github.com/ting0514",
-      "avatar_url": "https://avatars.githubusercontent.com/u/175179401?v=4",
-      "contributions": 1,
-      "avatar_path": "assets/data/avatars/ting0514.png"
+      "html_url": "https://github.com/parrowormsby720-beep",
+      "avatar_url": "https://avatars.githubusercontent.com/u/274773669?v=4",
+      "contributions": 0,
+      "avatar_path": "assets/data/avatars/parrowormsby720-beep.png"
     },
     {
       "login": "seven006gogogo",
@@ -242,17 +253,6 @@
       "avatar_url": "https://avatars.githubusercontent.com/u/134299392?v=4",
       "contributions": 0,
       "avatar_path": "assets/data/avatars/hcc-112.png"
-    },
-    {
-      "login": "parrowormsby720-beep",
-      "name": "parrowormsby720-beep",
-      "class_name": "25网安02",
-      "bio": "",
-      "location": "",
-      "html_url": "https://github.com/parrowormsby720-beep",
-      "avatar_url": "https://avatars.githubusercontent.com/u/274773669?v=4",
-      "contributions": 0,
-      "avatar_path": "assets/data/avatars/parrowormsby720-beep.png"
     },
     {
       "login": "hjfoerg235094",
